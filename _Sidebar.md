@@ -1,0 +1,22 @@
+#Week1 
+###本周作业
+简单：
+https://leetcode-cn.com/problems/remove-duplicates-from-sorted-array/
+https://leetcode-cn.com/problems/rotate-array/
+https://leetcode-cn.com/problems/merge-two-sorted-lists/
+https://leetcode-cn.com/problems/merge-sorted-array/
+https://leetcode-cn.com/problems/two-sum/
+https://leetcode-cn.com/problems/move-zeroes/
+https://leetcode-cn.com/problems/plus-one/
+###下周预习
+预习知识点：
+栈：如何实现浏览器的前进和后退功能？
+队列：队列在线程池等有限资源池中的应用
+散列表（上）：Word 文档中的单词拼写检查功能是如何实现的？
+散列表（中）：如何打造一个工业级水平的散列表？
+散列表（下）：为什么散列表和链表经常会一起使用？
+哈希算法（上）：如何防止数据库中的用户信息被脱库？
+哈希算法（下）：哈希算法在分布式系统中有哪些应用？
+###预习题目：
+有效的括号
+最小栈
